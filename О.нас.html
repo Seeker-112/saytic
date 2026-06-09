@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VVV-Travel: О нас</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+    body{min-height:100vh;background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:rgba(0,0,0,.15);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+    .logo{font-size:28px;font-weight:bold;letter-spacing:1px}
+    nav a{color:#fff;text-decoration:none;margin-left:20px;font-weight:600;position:relative;transition:.3s}
+    nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:#facc15;transition:.3s}
+    nav a:hover{color:#facc15}
+    nav a:hover::after{width:100%}
+    .hero{padding:60px 8%;max-width:1100px;margin:0 auto;text-align:center}
+    h1{font-size:52px;margin-bottom:15px}
+    .lead{font-size:18px;line-height:1.7;margin-bottom:16px}
+    .sublead{font-size:16px;line-height:1.7;margin-bottom:34px;opacity:.95}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:28px}
+    .card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:24px;backdrop-filter:blur(8px);transition:.3s;text-align:left}
+    .card:hover{transform:translateY(-6px)}
+    .card h3{color:#facc15;margin-bottom:10px}
+    .card p,.card li{font-size:15px;line-height:1.8}
+    .card ul{margin-left:18px}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:28px}
+    .stat{background:rgba(255,255,255,.1);border-radius:16px;padding:18px;text-align:center}
+    .stat strong{display:block;font-size:30px;color:#facc15;margin-bottom:6px}
+    .stat span{font-size:14px;line-height:1.4}
+    .note{margin-top:34px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:24px;backdrop-filter:blur(8px);text-align:left}
+    .note h3{color:#facc15;margin-bottom:10px}
+    .note p{font-size:16px;line-height:1.8;margin:0}
+    @media(max-width:768px){header{flex-direction:column;gap:12px}nav a{margin:0 10px;display:inline-block}h1{font-size:38px}.lead{font-size:16px}.sublead{font-size:15px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">VVV-Travel</div>
+    <nav>
+      <a href="file:///C:/Users/253042/Desktop/VVV-Travel/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.html">Главная</a>
+      <a href="file:///C:/Users/253042/Desktop/VVV-Travel/%D0%A2%D1%83%D1%80%D1%8B.html">Туры</a>
+      <a href="file:///C:/Users/253042/Desktop/VVV-Travel/%D0%9E.%D0%BD%D0%B0%D1%81.html">О нас</a>
+      <a href="file:///C:/Users/253042/Desktop/VVV-Travel/%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B.html?">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <h1>О нас</h1>
+    <p class="lead">VVV-Travel: Туристическое агентство, которое помогает людям путешествовать удобно, безопасно и с удовольствием.</p>
+    <p class="sublead">Мы подбираем туры под ваш бюджет, учитываем сезон, формат отдыха и пожелания по отелю, чтобы каждая поездка проходила спокойно и без лишних забот.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Наша миссия</h3>
+        <p>Делать путешествия доступными, понятными и комфортными для каждого клиента, помогая выбирать лучшие направления и проверенные варианты отдыха.</p>
+      </div>
+      <div class="card">
+        <h3>Наши ценности</h3>
+        <ul>
+          <li>Честность и прозрачность.</li>
+          <li>Внимание к деталям.</li>
+          <li>Надёжность и поддержка.</li>
+          <li>Индивидуальный подход.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Что мы делаем</h3>
+        <ul>
+          <li>Подбираем туры и отели.</li>
+          <li>Помогаем с бронированием.</li>
+          <li>Консультируем по маршрутам.</li>
+          <li>Сопровождаем до выезда.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>1200+</strong>
+        <span>довольных туристов</span>
+      </div>
+      <div class="stat">
+        <strong>25+</strong>
+        <span>популярных направлений</span>
+      </div>
+      <div class="stat">
+        <strong>24/7</strong>
+        <span>поддержка клиентов</span>
+      </div>
+      <div class="stat">
+        <strong>10+</strong>
+        <span>лет опыта в туризме</span>
+      </div>
+    </div>
+
+    <div class="note">
+      <h3>Почему нам доверяют</h3>
+      <p>Мы работаем только с проверенными партнёрами, предлагаем понятные условия бронирования и всегда стараемся подобрать вариант, который действительно подходит клиенту. Наша задача — не просто продать тур, а сделать отдых удобным, безопасным и запоминающимся.</p>
+    </div>
+  </main>
+</body>
+</html>
